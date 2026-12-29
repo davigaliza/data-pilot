@@ -1,0 +1,601 @@
+﻿order_id;data_pedido;cliente_id;categoria;produto;cidade;quantidade;preco_unitario;status;receita
+PED-00535;2025-01-01;CLI-0003;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;1;219,9;concluido;219,9
+PED-00240;2025-01-02;CLI-0137;Games;Controle Sem Fio;Belo Horizonte;2;399,9;concluido;799,8
+PED-00229;2025-01-04;CLI-0186;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;3;449,9;concluido;1349,7
+PED-00541;2025-01-05;CLI-0202;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;1;449,9;concluido;449,9
+PED-00032;2025-01-05;CLI-0068;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00073;2025-01-06;CLI-0195;Eletrônicos;"Smart TV 50""";Belo Horizonte;2;2299,9;concluido;4599,8
+PED-00517;2025-01-07;CLI-0067;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00449;2025-01-07;CLI-0181;Eletrônicos;Fone Bluetooth ANC;Salvador;2;449,9;concluido;899,8
+PED-00227;2025-01-08;CLI-0157;Acessórios;Hub USB-C 7 em 1;São Paulo;2;169,9;cancelado;339,8
+PED-00261;2025-01-09;CLI-0028;Acessórios;Teclado Mecânico;Salvador;2;389,9;cancelado;779,8
+PED-00323;2025-01-09;CLI-0203;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00267;2025-01-09;CLI-0077;Casa e Escritório;Luminária LED Mesa;Salvador;2;189,9;concluido;379,8
+PED-00586;2025-01-10;CLI-0129;Informática;SSD NVMe 1TB;Recife;1;489,9;concluido;489,9
+PED-00580;2025-01-12;CLI-0067;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;1;219,9;concluido;219,9
+PED-00290;2025-01-12;CLI-0190;Casa e Escritório;Luminária LED Mesa;Salvador;2;189,9;concluido;379,8
+PED-00236;2025-01-12;CLI-0109;Acessórios;Hub USB-C 7 em 1;São Paulo;1;169,9;concluido;169,9
+PED-00168;2025-01-14;CLI-0096;Informática;"Monitor 27"" QHD";Recife;1;1599,9;concluido;1599,9
+PED-00122;2025-01-17;CLI-0026;Eletrônicos;Fone Bluetooth ANC;Brasília;3;449,9;pendente;1349,7
+PED-00557;2025-01-17;CLI-0152;Acessórios;Hub USB-C 7 em 1;Curitiba;1;169,9;concluido;169,9
+PED-00038;2025-01-19;CLI-0094;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;cancelado;1199,0
+PED-00224;2025-01-19;CLI-0075;Informática;"Monitor 27"" QHD";Porto Alegre;1;1599,9;cancelado;1599,9
+PED-00432;2025-01-19;CLI-0164;Eletrônicos;"Smart TV 50""";Recife;2;2299,9;concluido;4599,8
+PED-00120;2025-01-20;CLI-0100;Informática;Notebook Ultrafino;Belo Horizonte;1;3899,0;concluido;3899,0
+PED-00114;2025-01-21;CLI-0076;Informática;SSD NVMe 1TB;São Paulo;1;489,9;concluido;489,9
+PED-00197;2025-01-22;CLI-0068;Eletrônicos;"Smart TV 50""";Porto Alegre;3;2299,9;concluido;6899,7
+PED-00548;2025-01-22;CLI-0023;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00143;2025-01-24;CLI-0055;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00414;2025-01-25;CLI-0180;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;concluido;1599,9
+PED-00430;2025-01-26;CLI-0118;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;concluido;1450,0
+PED-00025;2025-01-26;CLI-0061;Casa e Escritório;Cadeira Ergonômica;Salvador;4;1199,0;concluido;4796,0
+PED-00453;2025-01-27;CLI-0141;Casa e Escritório;Luminária LED Mesa;Porto Alegre;1;189,9;concluido;189,9
+PED-00313;2025-01-27;CLI-0024;Informática;SSD NVMe 1TB;Rio de Janeiro;2;489,9;concluido;979,8
+PED-00572;2025-01-28;CLI-0179;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;1;329,5;concluido;329,5
+PED-00388;2025-01-29;CLI-0200;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;2;449,9;cancelado;899,8
+PED-00354;2025-01-30;CLI-0041;Informática;"Monitor 27"" QHD";Recife;2;1599,9;concluido;3199,8
+PED-00304;2025-01-31;CLI-0181;Casa e Escritório;Luminária LED Mesa;Rio de Janeiro;1;189,9;concluido;189,9
+PED-00410;2025-02-03;CLI-0135;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;concluido;1599,9
+PED-00259;2025-02-04;CLI-0164;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00033;2025-02-05;CLI-0078;Informática;Notebook Ultrafino;Belo Horizonte;1;3899,0;concluido;3899,0
+PED-00553;2025-02-05;CLI-0199;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;concluido;1599,9
+PED-00145;2025-02-06;CLI-0081;Acessórios;Teclado Mecânico;Salvador;1;389,9;concluido;389,9
+PED-00543;2025-02-06;CLI-0032;Eletrônicos;Fone Bluetooth ANC;Brasília;2;449,9;pendente;899,8
+PED-00188;2025-02-07;CLI-0082;Games;Controle Sem Fio;Brasília;4;399,9;concluido;1599,6
+PED-00283;2025-02-07;CLI-0178;Casa e Escritório;Luminária LED Mesa;Belo Horizonte;1;189,9;concluido;189,9
+PED-00130;2025-02-07;CLI-0163;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00340;2025-02-08;CLI-0067;Eletrônicos;Caixa de Som Portátil;São Paulo;4;329,5;cancelado;1318,0
+PED-00067;2025-02-08;CLI-0176;Acessórios;Mouse Sem Fio Pro;Porto Alegre;1;219,9;concluido;219,9
+PED-00103;2025-02-08;CLI-0021;Games;Controle Sem Fio;Rio de Janeiro;2;399,9;cancelado;799,8
+PED-00195;2025-02-10;CLI-0158;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;concluido;189,9
+PED-00181;2025-02-10;CLI-0021;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00406;2025-02-11;CLI-0116;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00158;2025-02-11;CLI-0170;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;concluido;449,9
+PED-00374;2025-02-11;CLI-0068;Eletrônicos;Fone Bluetooth ANC;Salvador;1;449,9;concluido;449,9
+PED-00167;2025-02-12;CLI-0057;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00494;2025-02-12;CLI-0191;Games;Controle Sem Fio;São Paulo;1;399,9;concluido;399,9
+PED-00271;2025-02-13;CLI-0040;Informática;Notebook Ultrafino;São Paulo;2;3899,0;concluido;7798,0
+PED-00071;2025-02-14;CLI-0087;Informática;"Monitor 27"" QHD";Curitiba;1;1599,9;concluido;1599,9
+PED-00373;2025-02-14;CLI-0053;Acessórios;Hub USB-C 7 em 1;São Paulo;1;169,9;concluido;169,9
+PED-00318;2025-02-14;CLI-0110;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00431;2025-02-15;CLI-0005;Informática;Notebook Ultrafino;Porto Alegre;4;3899,0;concluido;15596,0
+PED-00223;2025-02-15;CLI-0045;Eletrônicos;Caixa de Som Portátil;Salvador;2;329,5;concluido;659,0
+PED-00124;2025-02-16;CLI-0086;Casa e Escritório;Luminária LED Mesa;São Paulo;4;189,9;concluido;759,6
+PED-00549;2025-02-16;CLI-0040;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00419;2025-02-16;CLI-0060;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00264;2025-02-17;CLI-0044;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;concluido;1599,9
+PED-00556;2025-02-19;CLI-0028;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00169;2025-02-20;CLI-0121;Casa e Escritório;Cadeira Ergonômica;Rio de Janeiro;1;1199,0;concluido;1199,0
+PED-00383;2025-02-21;CLI-0168;Games;Controle Sem Fio;São Paulo;3;399,9;concluido;1199,7
+PED-00221;2025-02-21;CLI-0141;Acessórios;Mouse Sem Fio Pro;São Paulo;2;219,9;pendente;439,8
+PED-00102;2025-02-21;CLI-0037;Informática;SSD NVMe 1TB;São Paulo;3;489,9;concluido;1469,7
+PED-00346;2025-02-22;CLI-0057;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00136;2025-02-23;CLI-0090;Eletrônicos;Caixa de Som Portátil;Brasília;1;329,5;cancelado;329,5
+PED-00436;2025-02-24;CLI-0118;Eletrônicos;"Smart TV 50""";Rio de Janeiro;3;2299,9;concluido;6899,7
+PED-00562;2025-02-24;CLI-0027;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;concluido;189,9
+PED-00220;2025-02-25;CLI-0058;Casa e Escritório;Cadeira Ergonômica;Salvador;1;1199,0;concluido;1199,0
+PED-00171;2025-02-26;CLI-0204;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00172;2025-02-26;CLI-0062;Informática;SSD NVMe 1TB;Belo Horizonte;1;489,9;concluido;489,9
+PED-00382;2025-02-27;CLI-0026;Eletrônicos;Caixa de Som Portátil;Recife;1;329,5;cancelado;329,5
+PED-00456;2025-02-28;CLI-0011;Informática;SSD NVMe 1TB;Curitiba;1;489,9;concluido;489,9
+PED-00137;2025-02-28;CLI-0210;Casa e Escritório;Mesa Regulável;Recife;2;1450,0;concluido;2900,0
+PED-00329;2025-03-02;CLI-0183;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;pendente;449,9
+PED-00513;2025-03-03;CLI-0139;Acessórios;Hub USB-C 7 em 1;São Paulo;1;169,9;pendente;169,9
+PED-00546;2025-03-04;CLI-0171;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00524;2025-03-04;CLI-0167;Acessórios;Hub USB-C 7 em 1;Belo Horizonte;1;169,9;concluido;169,9
+PED-00194;2025-03-05;CLI-0089;Informática;Notebook Ultrafino;Porto Alegre;1;3899,0;pendente;3899,0
+PED-00550;2025-03-06;CLI-0207;Informática;SSD NVMe 1TB;Porto Alegre;2;489,9;cancelado;979,8
+PED-00018;2025-03-07;CLI-0109;Games;Console Next-Gen;Salvador;1;3499,0;pendente;3499,0
+PED-00207;2025-03-07;CLI-0037;Informática;"Monitor 27"" QHD";Rio de Janeiro;1;1599,9;concluido;1599,9
+PED-00061;2025-03-07;CLI-0022;Casa e Escritório;Mesa Regulável;Curitiba;1;1450,0;concluido;1450,0
+PED-00126;2025-03-08;CLI-0004;Acessórios;Mouse Sem Fio Pro;São Paulo;2;219,9;concluido;439,8
+PED-00322;2025-03-09;CLI-0196;Acessórios;Teclado Mecânico;Curitiba;1;389,9;concluido;389,9
+PED-00405;2025-03-12;CLI-0037;Informática;SSD NVMe 1TB;Recife;3;489,9;concluido;1469,7
+PED-00498;2025-03-12;CLI-0042;Casa e Escritório;Luminária LED Mesa;Porto Alegre;1;189,9;concluido;189,9
+PED-00590;2025-03-12;CLI-0198;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;3;169,9;concluido;509,7
+PED-00474;2025-03-13;CLI-0020;Eletrônicos;Caixa de Som Portátil;São Paulo;3;329,5;cancelado;988,5
+PED-00245;2025-03-15;CLI-0152;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;cancelado;1450,0
+PED-00500;2025-03-16;CLI-0021;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00212;2025-03-17;CLI-0005;Informática;SSD NVMe 1TB;São Paulo;3;489,9;concluido;1469,7
+PED-00081;2025-03-18;CLI-0196;Games;Console Next-Gen;São Paulo;4;3499,0;concluido;13996,0
+PED-00262;2025-03-18;CLI-0102;Casa e Escritório;Mesa Regulável;São Paulo;2;1450,0;concluido;2900,0
+PED-00099;2025-03-18;CLI-0117;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;cancelado;1599,9
+PED-00213;2025-03-19;CLI-0189;Eletrônicos;Caixa de Som Portátil;Salvador;2;329,5;concluido;659,0
+PED-00016;2025-03-20;CLI-0126;Eletrônicos;Caixa de Som Portátil;Curitiba;3;329,5;concluido;988,5
+PED-00066;2025-03-25;CLI-0097;Eletrônicos;"Smart TV 50""";Belo Horizonte;3;2299,9;concluido;6899,7
+PED-00459;2025-03-27;CLI-0172;Acessórios;Hub USB-C 7 em 1;São Paulo;1;169,9;concluido;169,9
+PED-00526;2025-03-27;CLI-0019;Games;Controle Sem Fio;Belo Horizonte;2;399,9;concluido;799,8
+PED-00285;2025-03-27;CLI-0193;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;2;329,5;concluido;659,0
+PED-00379;2025-03-30;CLI-0109;Eletrônicos;"Smart TV 50""";São Paulo;2;2299,9;concluido;4599,8
+PED-00362;2025-03-31;CLI-0151;Casa e Escritório;Luminária LED Mesa;São Paulo;2;189,9;concluido;379,8
+PED-00506;2025-03-31;CLI-0030;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00391;2025-04-01;CLI-0067;Informática;SSD NVMe 1TB;São Paulo;1;489,9;concluido;489,9
+PED-00521;2025-04-01;CLI-0202;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00334;2025-04-02;CLI-0120;Casa e Escritório;Cadeira Ergonômica;São Paulo;3;1199,0;cancelado;3597,0
+PED-00044;2025-04-02;CLI-0187;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00078;2025-04-02;CLI-0142;Acessórios;Mouse Sem Fio Pro;Recife;1;219,9;concluido;219,9
+PED-00425;2025-04-03;CLI-0187;Acessórios;Hub USB-C 7 em 1;Curitiba;1;169,9;pendente;169,9
+PED-00364;2025-04-04;CLI-0128;Games;Headset Gamer;Belo Horizonte;1;349,9;concluido;349,9
+PED-00072;2025-04-04;CLI-0180;Informática;"Monitor 27"" QHD";Salvador;1;1599,9;cancelado;1599,9
+PED-00375;2025-04-05;CLI-0120;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00554;2025-04-05;CLI-0185;Casa e Escritório;Mesa Regulável;São Paulo;2;1450,0;concluido;2900,0
+PED-00451;2025-04-06;CLI-0143;Acessórios;Mouse Sem Fio Pro;Rio de Janeiro;1;219,9;concluido;219,9
+PED-00350;2025-04-06;CLI-0063;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00540;2025-04-07;CLI-0073;Eletrônicos;Caixa de Som Portátil;Recife;1;329,5;concluido;329,5
+PED-00555;2025-04-08;CLI-0105;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00161;2025-04-09;CLI-0130;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00348;2025-04-12;CLI-0208;Informática;Notebook Ultrafino;Brasília;1;3899,0;concluido;3899,0
+PED-00582;2025-04-13;CLI-0018;Casa e Escritório;Cadeira Ergonômica;Recife;1;1199,0;concluido;1199,0
+PED-00380;2025-04-14;CLI-0207;Casa e Escritório;Luminária LED Mesa;Salvador;1;189,9;concluido;189,9
+PED-00010;2025-04-19;CLI-0102;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;cancelado;189,9
+PED-00314;2025-04-20;CLI-0003;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00455;2025-04-20;CLI-0136;Informática;"Monitor 27"" QHD";Porto Alegre;1;1599,9;concluido;1599,9
+PED-00204;2025-04-21;CLI-0168;Eletrônicos;Fone Bluetooth ANC;Salvador;1;449,9;concluido;449,9
+PED-00004;2025-04-21;CLI-0089;Informática;Notebook Ultrafino;Rio de Janeiro;1;3899,0;concluido;3899,0
+PED-00344;2025-04-21;CLI-0102;Informática;Notebook Ultrafino;Recife;2;3899,0;concluido;7798,0
+PED-00142;2025-04-21;CLI-0152;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;concluido;449,9
+PED-00511;2025-04-22;CLI-0128;Informática;SSD NVMe 1TB;Salvador;2;489,9;concluido;979,8
+PED-00003;2025-04-23;CLI-0109;Informática;Notebook Ultrafino;São Paulo;2;3899,0;concluido;7798,0
+PED-00472;2025-04-24;CLI-0188;Casa e Escritório;Mesa Regulável;São Paulo;2;1450,0;concluido;2900,0
+PED-00400;2025-04-24;CLI-0130;Casa e Escritório;Mesa Regulável;Curitiba;3;1450,0;concluido;4350,0
+PED-00558;2025-04-24;CLI-0021;Eletrônicos;"Smart TV 50""";Salvador;2;2299,9;concluido;4599,8
+PED-00412;2025-04-25;CLI-0032;Eletrônicos;Caixa de Som Portátil;Belo Horizonte;1;329,5;concluido;329,5
+PED-00394;2025-04-25;CLI-0071;Acessórios;Teclado Mecânico;Porto Alegre;2;389,9;concluido;779,8
+PED-00527;2025-04-27;CLI-0070;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;cancelado;189,9
+PED-00244;2025-04-30;CLI-0210;Acessórios;Teclado Mecânico;Porto Alegre;1;389,9;concluido;389,9
+PED-00164;2025-04-30;CLI-0174;Informática;"Monitor 27"" QHD";São Paulo;3;1599,9;pendente;4799,7
+PED-00105;2025-05-01;CLI-0026;Games;Console Next-Gen;Rio de Janeiro;2;3499,0;concluido;6998,0
+PED-00547;2025-05-01;CLI-0102;Informática;Notebook Ultrafino;Curitiba;2;3899,0;concluido;7798,0
+PED-00040;2025-05-02;CLI-0189;Games;Console Next-Gen;São Paulo;3;3499,0;cancelado;10497,0
+PED-00518;2025-05-02;CLI-0054;Games;Controle Sem Fio;Belo Horizonte;1;399,9;concluido;399,9
+PED-00365;2025-05-02;CLI-0182;Informática;SSD NVMe 1TB;São Paulo;3;489,9;concluido;1469,7
+PED-00512;2025-05-04;CLI-0092;Eletrônicos;"Smart TV 50""";Brasília;2;2299,9;concluido;4599,8
+PED-00252;2025-05-05;CLI-0199;Acessórios;Teclado Mecânico;Belo Horizonte;3;389,9;concluido;1169,7
+PED-00579;2025-05-05;CLI-0029;Games;Controle Sem Fio;Porto Alegre;1;399,9;concluido;399,9
+PED-00097;2025-05-05;CLI-0035;Eletrônicos;"Smart TV 50""";Belo Horizonte;3;2299,9;cancelado;6899,7
+PED-00051;2025-05-06;CLI-0148;Casa e Escritório;Cadeira Ergonômica;Salvador;1;1199,0;concluido;1199,0
+PED-00243;2025-05-06;CLI-0199;Informática;Notebook Ultrafino;Porto Alegre;1;3899,0;concluido;3899,0
+PED-00107;2025-05-06;CLI-0098;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00319;2025-05-07;CLI-0073;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00241;2025-05-07;CLI-0029;Eletrônicos;"Smart TV 50""";Porto Alegre;3;2299,9;concluido;6899,7
+PED-00216;2025-05-07;CLI-0177;Informática;"Monitor 27"" QHD";Porto Alegre;2;1599,9;concluido;3199,8
+PED-00202;2025-05-08;CLI-0049;Games;Controle Sem Fio;Porto Alegre;3;399,9;concluido;1199,7
+PED-00510;2025-05-08;CLI-0046;Informática;SSD NVMe 1TB;São Paulo;2;489,9;concluido;979,8
+PED-00063;2025-05-10;CLI-0090;Informática;SSD NVMe 1TB;Recife;1;489,9;concluido;489,9
+PED-00080;2025-05-10;CLI-0162;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00369;2025-05-14;CLI-0020;Eletrônicos;"Smart TV 50""";São Paulo;3;2299,9;concluido;6899,7
+PED-00345;2025-05-14;CLI-0141;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;2;449,9;concluido;899,8
+PED-00496;2025-05-14;CLI-0102;Informática;"Monitor 27"" QHD";Recife;1;1599,9;concluido;1599,9
+PED-00481;2025-05-15;CLI-0168;Casa e Escritório;Mesa Regulável;Rio de Janeiro;2;1450,0;cancelado;2900,0
+PED-00187;2025-05-15;CLI-0126;Acessórios;Mouse Sem Fio Pro;Rio de Janeiro;4;219,9;concluido;879,6
+PED-00420;2025-05-16;CLI-0093;Eletrônicos;"Smart TV 50""";Brasília;3;2299,9;concluido;6899,7
+PED-00355;2025-05-17;CLI-0057;Acessórios;Hub USB-C 7 em 1;Recife;1;169,9;concluido;169,9
+PED-00310;2025-05-18;CLI-0125;Informática;SSD NVMe 1TB;Belo Horizonte;1;489,9;concluido;489,9
+PED-00393;2025-05-18;CLI-0166;Casa e Escritório;Luminária LED Mesa;Salvador;1;189,9;concluido;189,9
+PED-00520;2025-05-19;CLI-0190;Casa e Escritório;Mesa Regulável;Brasília;1;1450,0;concluido;1450,0
+PED-00441;2025-05-21;CLI-0106;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;concluido;1599,9
+PED-00077;2025-05-22;CLI-0050;Games;Headset Gamer;Recife;1;349,9;concluido;349,9
+PED-00043;2025-05-23;CLI-0008;Casa e Escritório;Luminária LED Mesa;Belo Horizonte;4;189,9;concluido;759,6
+PED-00007;2025-05-23;CLI-0069;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00386;2025-05-24;CLI-0035;Acessórios;Hub USB-C 7 em 1;Brasília;1;169,9;concluido;169,9
+PED-00566;2025-05-26;CLI-0055;Casa e Escritório;Mesa Regulável;Recife;1;1450,0;cancelado;1450,0
+PED-00027;2025-05-27;CLI-0049;Games;Headset Gamer;Belo Horizonte;2;349,9;concluido;699,8
+PED-00446;2025-05-27;CLI-0193;Eletrônicos;"Smart TV 50""";Rio de Janeiro;2;2299,9;concluido;4599,8
+PED-00109;2025-05-28;CLI-0077;Eletrônicos;Fone Bluetooth ANC;Recife;3;449,9;concluido;1349,7
+PED-00094;2025-05-28;CLI-0205;Acessórios;Mouse Sem Fio Pro;Curitiba;1;219,9;concluido;219,9
+PED-00144;2025-05-29;CLI-0137;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00399;2025-06-01;CLI-0147;Informática;"Monitor 27"" QHD";Curitiba;2;1599,9;concluido;3199,8
+PED-00199;2025-06-02;CLI-0053;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;1;219,9;concluido;219,9
+PED-00302;2025-06-02;CLI-0113;Eletrônicos;Fone Bluetooth ANC;Brasília;1;449,9;cancelado;449,9
+PED-00225;2025-06-02;CLI-0140;Eletrônicos;Fone Bluetooth ANC;Recife;1;449,9;concluido;449,9
+PED-00372;2025-06-02;CLI-0014;Eletrônicos;Caixa de Som Portátil;Belo Horizonte;1;329,5;concluido;329,5
+PED-00276;2025-06-03;CLI-0127;Eletrônicos;Fone Bluetooth ANC;Porto Alegre;3;449,9;concluido;1349,7
+PED-00415;2025-06-04;CLI-0036;Eletrônicos;Caixa de Som Portátil;Curitiba;1;329,5;concluido;329,5
+PED-00182;2025-06-06;CLI-0011;Acessórios;Mouse Sem Fio Pro;Rio de Janeiro;2;219,9;concluido;439,8
+PED-00363;2025-06-07;CLI-0147;Informática;Notebook Ultrafino;Recife;2;3899,0;concluido;7798,0
+PED-00017;2025-06-07;CLI-0125;Informática;SSD NVMe 1TB;São Paulo;3;489,9;concluido;1469,7
+PED-00159;2025-06-08;CLI-0190;Casa e Escritório;Mesa Regulável;Curitiba;2;1450,0;pendente;2900,0
+PED-00327;2025-06-08;CLI-0180;Casa e Escritório;Cadeira Ergonômica;Porto Alegre;1;1199,0;concluido;1199,0
+PED-00326;2025-06-08;CLI-0112;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00531;2025-06-08;CLI-0044;Acessórios;Teclado Mecânico;São Paulo;2;389,9;concluido;779,8
+PED-00019;2025-06-09;CLI-0031;Acessórios;Teclado Mecânico;Belo Horizonte;1;389,9;concluido;389,9
+PED-00095;2025-06-09;CLI-0030;Casa e Escritório;Cadeira Ergonômica;Brasília;1;1199,0;concluido;1199,0
+PED-00186;2025-06-10;CLI-0133;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00598;2025-06-10;CLI-0181;Games;Headset Gamer;Belo Horizonte;1;349,9;concluido;349,9
+PED-00200;2025-06-10;CLI-0095;Informática;"Monitor 27"" QHD";São Paulo;4;1599,9;concluido;6399,6
+PED-00133;2025-06-10;CLI-0024;Informática;Notebook Ultrafino;Belo Horizonte;2;3899,0;concluido;7798,0
+PED-00092;2025-06-11;CLI-0001;Eletrônicos;Fone Bluetooth ANC;Brasília;3;449,9;concluido;1349,7
+PED-00201;2025-06-13;CLI-0075;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;pendente;449,9
+PED-00254;2025-06-13;CLI-0190;Informática;"Monitor 27"" QHD";Brasília;1;1599,9;concluido;1599,9
+PED-00577;2025-06-14;CLI-0206;Casa e Escritório;Mesa Regulável;Rio de Janeiro;1;1450,0;concluido;1450,0
+PED-00387;2025-06-14;CLI-0105;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00333;2025-06-14;CLI-0096;Games;Controle Sem Fio;São Paulo;1;399,9;concluido;399,9
+PED-00154;2025-06-14;CLI-0088;Casa e Escritório;Cadeira Ergonômica;Brasília;1;1199,0;pendente;1199,0
+PED-00088;2025-06-15;CLI-0148;Eletrônicos;"Smart TV 50""";Brasília;4;2299,9;concluido;9199,6
+PED-00280;2025-06-16;CLI-0052;Acessórios;Teclado Mecânico;Salvador;1;389,9;concluido;389,9
+PED-00532;2025-06-16;CLI-0035;Informática;SSD NVMe 1TB;Belo Horizonte;3;489,9;pendente;1469,7
+PED-00564;2025-06-16;CLI-0156;Informática;SSD NVMe 1TB;Porto Alegre;1;489,9;concluido;489,9
+PED-00209;2025-06-17;CLI-0077;Informática;"Monitor 27"" QHD";Porto Alegre;4;1599,9;concluido;6399,6
+PED-00091;2025-06-18;CLI-0141;Informática;SSD NVMe 1TB;Brasília;3;489,9;concluido;1469,7
+PED-00359;2025-06-19;CLI-0206;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;cancelado;2299,9
+PED-00278;2025-06-21;CLI-0083;Acessórios;Hub USB-C 7 em 1;São Paulo;4;169,9;concluido;679,6
+PED-00370;2025-06-23;CLI-0168;Casa e Escritório;Mesa Regulável;Rio de Janeiro;2;1450,0;concluido;2900,0
+PED-00116;2025-06-23;CLI-0174;Informática;Notebook Ultrafino;Recife;1;3899,0;concluido;3899,0
+PED-00148;2025-06-23;CLI-0131;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00499;2025-06-23;CLI-0163;Casa e Escritório;Luminária LED Mesa;São Paulo;2;189,9;concluido;379,8
+PED-00180;2025-06-23;CLI-0069;Informática;"Monitor 27"" QHD";Brasília;1;1599,9;concluido;1599,9
+PED-00411;2025-06-25;CLI-0208;Informática;Notebook Ultrafino;Salvador;1;3899,0;concluido;3899,0
+PED-00218;2025-06-26;CLI-0021;Acessórios;Teclado Mecânico;Recife;1;389,9;concluido;389,9
+PED-00353;2025-06-26;CLI-0153;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;concluido;1450,0
+PED-00328;2025-06-27;CLI-0192;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00505;2025-06-27;CLI-0104;Informática;SSD NVMe 1TB;Belo Horizonte;4;489,9;concluido;1959,6
+PED-00534;2025-06-27;CLI-0067;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00428;2025-06-27;CLI-0157;Casa e Escritório;Cadeira Ergonômica;Belo Horizonte;2;1199,0;concluido;2398,0
+PED-00289;2025-06-28;CLI-0012;Informática;SSD NVMe 1TB;São Paulo;1;489,9;concluido;489,9
+PED-00395;2025-06-28;CLI-0102;Eletrônicos;Fone Bluetooth ANC;Brasília;2;449,9;concluido;899,8
+PED-00493;2025-06-29;CLI-0066;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00149;2025-06-29;CLI-0051;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00059;2025-06-30;CLI-0205;Informática;"Monitor 27"" QHD";Porto Alegre;1;1599,9;concluido;1599,9
+PED-00356;2025-07-01;CLI-0207;Games;Console Next-Gen;Curitiba;1;3499,0;concluido;3499,0
+PED-00525;2025-07-01;CLI-0158;Casa e Escritório;Luminária LED Mesa;São Paulo;1;189,9;concluido;189,9
+PED-00464;2025-07-03;CLI-0196;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;cancelado;329,5
+PED-00559;2025-07-04;CLI-0015;Games;Controle Sem Fio;Brasília;2;399,9;concluido;799,8
+PED-00284;2025-07-04;CLI-0197;Acessórios;Hub USB-C 7 em 1;São Paulo;2;169,9;concluido;339,8
+PED-00503;2025-07-04;CLI-0103;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00484;2025-07-05;CLI-0185;Acessórios;Hub USB-C 7 em 1;Brasília;1;169,9;concluido;169,9
+PED-00332;2025-07-06;CLI-0190;Eletrônicos;"Smart TV 50""";Salvador;1;2299,9;concluido;2299,9
+PED-00519;2025-07-06;CLI-0176;Informática;Notebook Ultrafino;Recife;1;3899,0;concluido;3899,0
+PED-00046;2025-07-06;CLI-0032;Games;Controle Sem Fio;Curitiba;2;399,9;concluido;799,8
+PED-00336;2025-07-08;CLI-0204;Informática;Notebook Ultrafino;Belo Horizonte;2;3899,0;concluido;7798,0
+PED-00390;2025-07-08;CLI-0062;Casa e Escritório;Luminária LED Mesa;Curitiba;3;189,9;concluido;569,7
+PED-00514;2025-07-10;CLI-0196;Informática;SSD NVMe 1TB;Belo Horizonte;3;489,9;cancelado;1469,7
+PED-00403;2025-07-10;CLI-0150;Informática;Notebook Ultrafino;Brasília;1;3899,0;concluido;3899,0
+PED-00347;2025-07-10;CLI-0209;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00156;2025-07-10;CLI-0162;Informática;"Monitor 27"" QHD";São Paulo;2;1599,9;concluido;3199,8
+PED-00175;2025-07-11;CLI-0161;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00140;2025-07-12;CLI-0146;Informática;"Monitor 27"" QHD";Rio de Janeiro;1;1599,9;concluido;1599,9
+PED-00565;2025-07-12;CLI-0102;Games;Controle Sem Fio;Belo Horizonte;1;399,9;concluido;399,9
+PED-00413;2025-07-12;CLI-0013;Informática;SSD NVMe 1TB;Curitiba;2;489,9;concluido;979,8
+PED-00131;2025-07-15;CLI-0204;Casa e Escritório;Mesa Regulável;Rio de Janeiro;1;1450,0;concluido;1450,0
+PED-00457;2025-07-15;CLI-0007;Games;Controle Sem Fio;Porto Alegre;1;399,9;cancelado;399,9
+PED-00101;2025-07-17;CLI-0010;Acessórios;Hub USB-C 7 em 1;Belo Horizonte;4;169,9;concluido;679,6
+PED-00544;2025-07-17;CLI-0189;Informática;SSD NVMe 1TB;São Paulo;4;489,9;concluido;1959,6
+PED-00377;2025-07-18;CLI-0147;Informática;SSD NVMe 1TB;Salvador;2;489,9;cancelado;979,8
+PED-00480;2025-07-18;CLI-0027;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00058;2025-07-19;CLI-0148;Casa e Escritório;Luminária LED Mesa;Salvador;1;189,9;concluido;189,9
+PED-00272;2025-07-19;CLI-0195;Eletrônicos;"Smart TV 50""";Rio de Janeiro;3;2299,9;concluido;6899,7
+PED-00287;2025-07-20;CLI-0007;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00516;2025-07-21;CLI-0118;Acessórios;Teclado Mecânico;Porto Alegre;4;389,9;concluido;1559,6
+PED-00465;2025-07-22;CLI-0101;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00530;2025-07-23;CLI-0168;Games;Console Next-Gen;São Paulo;1;3499,0;cancelado;3499,0
+PED-00515;2025-07-23;CLI-0139;Casa e Escritório;Cadeira Ergonômica;Rio de Janeiro;1;1199,0;concluido;1199,0
+PED-00501;2025-07-25;CLI-0199;Casa e Escritório;Luminária LED Mesa;São Paulo;4;189,9;concluido;759,6
+PED-00504;2025-07-27;CLI-0141;Casa e Escritório;Luminária LED Mesa;Salvador;2;189,9;concluido;379,8
+PED-00222;2025-07-28;CLI-0074;Games;Controle Sem Fio;São Paulo;1;399,9;concluido;399,9
+PED-00282;2025-07-29;CLI-0184;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;concluido;449,9
+PED-00351;2025-07-30;CLI-0052;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00135;2025-07-30;CLI-0074;Acessórios;Teclado Mecânico;Porto Alegre;3;389,9;concluido;1169,7
+PED-00288;2025-08-01;CLI-0117;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;1;329,5;concluido;329,5
+PED-00098;2025-08-01;CLI-0077;Acessórios;Teclado Mecânico;Rio de Janeiro;2;389,9;concluido;779,8
+PED-00232;2025-08-01;CLI-0196;Games;Headset Gamer;Brasília;2;349,9;concluido;699,8
+PED-00571;2025-08-02;CLI-0003;Eletrônicos;"Smart TV 50""";Brasília;2;2299,9;concluido;4599,8
+PED-00538;2025-08-05;CLI-0073;Casa e Escritório;Luminária LED Mesa;Curitiba;2;189,9;concluido;379,8
+PED-00445;2025-08-05;CLI-0015;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00315;2025-08-05;CLI-0027;Informática;Notebook Ultrafino;Porto Alegre;1;3899,0;concluido;3899,0
+PED-00589;2025-08-07;CLI-0168;Games;Controle Sem Fio;São Paulo;1;399,9;concluido;399,9
+PED-00421;2025-08-07;CLI-0166;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00228;2025-08-07;CLI-0123;Eletrônicos;Caixa de Som Portátil;Recife;1;329,5;concluido;329,5
+PED-00049;2025-08-09;CLI-0055;Casa e Escritório;Mesa Regulável;Rio de Janeiro;1;1450,0;concluido;1450,0
+PED-00132;2025-08-09;CLI-0187;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;2;449,9;concluido;899,8
+PED-00367;2025-08-13;CLI-0140;Games;Controle Sem Fio;Rio de Janeiro;1;399,9;concluido;399,9
+PED-00422;2025-08-13;CLI-0047;Informática;SSD NVMe 1TB;Brasília;1;489,9;concluido;489,9
+PED-00317;2025-08-14;CLI-0176;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;1;329,5;concluido;329,5
+PED-00037;2025-08-15;CLI-0177;Informática;Notebook Ultrafino;Recife;1;3899,0;cancelado;3899,0
+PED-00592;2025-08-15;CLI-0200;Acessórios;Hub USB-C 7 em 1;São Paulo;3;169,9;concluido;509,7
+PED-00054;2025-08-15;CLI-0115;Acessórios;Hub USB-C 7 em 1;Salvador;1;169,9;cancelado;169,9
+PED-00128;2025-08-18;CLI-0158;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00523;2025-08-19;CLI-0066;Informática;"Monitor 27"" QHD";Salvador;1;1599,9;concluido;1599,9
+PED-00599;2025-08-20;CLI-0189;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00423;2025-08-22;CLI-0205;Informática;"Monitor 27"" QHD";Curitiba;2;1599,9;concluido;3199,8
+PED-00129;2025-08-23;CLI-0028;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;2;449,9;concluido;899,8
+PED-00508;2025-08-23;CLI-0098;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00309;2025-08-23;CLI-0110;Acessórios;Mouse Sem Fio Pro;Rio de Janeiro;2;219,9;concluido;439,8
+PED-00263;2025-08-24;CLI-0021;Games;Console Next-Gen;Brasília;1;3499,0;concluido;3499,0
+PED-00005;2025-08-24;CLI-0161;Games;Controle Sem Fio;Rio de Janeiro;1;399,9;concluido;399,9
+PED-00165;2025-08-25;CLI-0210;Acessórios;Hub USB-C 7 em 1;Recife;1;169,9;concluido;169,9
+PED-00473;2025-08-25;CLI-0156;Acessórios;Teclado Mecânico;São Paulo;1;389,9;concluido;389,9
+PED-00469;2025-08-25;CLI-0186;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00343;2025-08-26;CLI-0181;Eletrônicos;"Smart TV 50""";Rio de Janeiro;2;2299,9;concluido;4599,8
+PED-00542;2025-08-26;CLI-0015;Eletrônicos;"Smart TV 50""";Recife;2;2299,9;concluido;4599,8
+PED-00477;2025-08-26;CLI-0207;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;pendente;449,9
+PED-00191;2025-08-28;CLI-0102;Casa e Escritório;Luminária LED Mesa;São Paulo;3;189,9;pendente;569,7
+PED-00476;2025-08-30;CLI-0188;Eletrônicos;Fone Bluetooth ANC;Porto Alegre;1;449,9;cancelado;449,9
+PED-00404;2025-08-30;CLI-0014;Casa e Escritório;Luminária LED Mesa;Rio de Janeiro;1;189,9;cancelado;189,9
+PED-00022;2025-08-31;CLI-0106;Eletrônicos;"Smart TV 50""";Rio de Janeiro;2;2299,9;concluido;4599,8
+PED-00545;2025-08-31;CLI-0191;Games;Controle Sem Fio;Porto Alegre;1;399,9;cancelado;399,9
+PED-00075;2025-08-31;CLI-0117;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00055;2025-09-01;CLI-0125;Acessórios;Hub USB-C 7 em 1;Porto Alegre;1;169,9;concluido;169,9
+PED-00536;2025-09-02;CLI-0141;Acessórios;Teclado Mecânico;Brasília;1;389,9;concluido;389,9
+PED-00279;2025-09-03;CLI-0126;Games;Controle Sem Fio;Porto Alegre;1;399,9;pendente;399,9
+PED-00217;2025-09-03;CLI-0174;Games;Headset Gamer;São Paulo;1;349,9;concluido;349,9
+PED-00418;2025-09-04;CLI-0147;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00426;2025-09-05;CLI-0168;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;concluido;449,9
+PED-00439;2025-09-05;CLI-0209;Acessórios;Mouse Sem Fio Pro;São Paulo;2;219,9;concluido;439,8
+PED-00052;2025-09-11;CLI-0198;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;cancelado;329,5
+PED-00321;2025-09-11;CLI-0004;Informática;SSD NVMe 1TB;Belo Horizonte;1;489,9;pendente;489,9
+PED-00108;2025-09-12;CLI-0171;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;2;449,9;concluido;899,8
+PED-00330;2025-09-12;CLI-0041;Informática;"Monitor 27"" QHD";São Paulo;2;1599,9;concluido;3199,8
+PED-00256;2025-09-13;CLI-0186;Games;Controle Sem Fio;Brasília;1;399,9;concluido;399,9
+PED-00015;2025-09-14;CLI-0164;Casa e Escritório;Cadeira Ergonômica;Rio de Janeiro;3;1199,0;concluido;3597,0
+PED-00269;2025-09-14;CLI-0088;Informática;Notebook Ultrafino;Brasília;1;3899,0;concluido;3899,0
+PED-00155;2025-09-16;CLI-0134;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;1;329,5;concluido;329,5
+PED-00226;2025-09-16;CLI-0166;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00429;2025-09-16;CLI-0062;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;1;219,9;concluido;219,9
+PED-00047;2025-09-17;CLI-0050;Informática;"Monitor 27"" QHD";Belo Horizonte;2;1599,9;concluido;3199,8
+PED-00190;2025-09-18;CLI-0093;Games;Console Next-Gen;Belo Horizonte;1;3499,0;concluido;3499,0
+PED-00584;2025-09-18;CLI-0023;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;concluido;449,9
+PED-00235;2025-09-19;CLI-0015;Eletrônicos;"Smart TV 50""";Belo Horizonte;1;2299,9;concluido;2299,9
+PED-00396;2025-09-19;CLI-0073;Games;Controle Sem Fio;Curitiba;1;399,9;concluido;399,9
+PED-00296;2025-09-19;CLI-0163;Casa e Escritório;Luminária LED Mesa;São Paulo;1;189,9;concluido;189,9
+PED-00416;2025-09-19;CLI-0156;Eletrônicos;"Smart TV 50""";Belo Horizonte;2;2299,9;concluido;4599,8
+PED-00203;2025-09-21;CLI-0130;Games;Controle Sem Fio;Recife;1;399,9;concluido;399,9
+PED-00458;2025-09-21;CLI-0083;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00178;2025-09-21;CLI-0049;Acessórios;Teclado Mecânico;Porto Alegre;1;389,9;concluido;389,9
+PED-00305;2025-09-21;CLI-0106;Acessórios;Mouse Sem Fio Pro;Porto Alegre;1;219,9;cancelado;219,9
+PED-00600;2025-09-22;CLI-0078;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00398;2025-09-22;CLI-0036;Games;Headset Gamer;Rio de Janeiro;1;349,9;concluido;349,9
+PED-00482;2025-09-22;CLI-0089;Games;Console Next-Gen;Rio de Janeiro;1;3499,0;concluido;3499,0
+PED-00339;2025-09-24;CLI-0025;Games;Controle Sem Fio;São Paulo;4;399,9;concluido;1599,6
+PED-00082;2025-09-25;CLI-0079;Games;Controle Sem Fio;Recife;3;399,9;concluido;1199,7
+PED-00417;2025-09-25;CLI-0128;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;cancelado;1599,9
+PED-00492;2025-09-25;CLI-0206;Games;Headset Gamer;São Paulo;1;349,9;concluido;349,9
+PED-00490;2025-09-25;CLI-0046;Casa e Escritório;Mesa Regulável;Curitiba;2;1450,0;concluido;2900,0
+PED-00192;2025-09-27;CLI-0165;Informática;SSD NVMe 1TB;Recife;1;489,9;concluido;489,9
+PED-00174;2025-09-27;CLI-0121;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00233;2025-09-27;CLI-0141;Acessórios;Mouse Sem Fio Pro;São Paulo;3;219,9;cancelado;659,7
+PED-00491;2025-09-30;CLI-0139;Eletrônicos;Fone Bluetooth ANC;Salvador;2;449,9;concluido;899,8
+PED-00561;2025-09-30;CLI-0046;Eletrônicos;Caixa de Som Portátil;Curitiba;1;329,5;concluido;329,5
+PED-00253;2025-10-01;CLI-0026;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;concluido;1599,9
+PED-00104;2025-10-01;CLI-0139;Informática;SSD NVMe 1TB;Belo Horizonte;3;489,9;concluido;1469,7
+PED-00024;2025-10-02;CLI-0020;Informática;"Monitor 27"" QHD";Salvador;1;1599,9;concluido;1599,9
+PED-00507;2025-10-03;CLI-0124;Casa e Escritório;Luminária LED Mesa;Rio de Janeiro;1;189,9;concluido;189,9
+PED-00467;2025-10-03;CLI-0089;Eletrônicos;"Smart TV 50""";Salvador;2;2299,9;concluido;4599,8
+PED-00237;2025-10-05;CLI-0074;Games;Console Next-Gen;Belo Horizonte;4;3499,0;concluido;13996,0
+PED-00358;2025-10-05;CLI-0006;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00552;2025-10-05;CLI-0120;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00301;2025-10-05;CLI-0109;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00123;2025-10-06;CLI-0032;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;pendente;1199,0
+PED-00215;2025-10-07;CLI-0068;Acessórios;Hub USB-C 7 em 1;Brasília;2;169,9;concluido;339,8
+PED-00435;2025-10-08;CLI-0184;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;3;219,9;concluido;659,7
+PED-00563;2025-10-09;CLI-0091;Informática;Notebook Ultrafino;Curitiba;1;3899,0;cancelado;3899,0
+PED-00189;2025-10-09;CLI-0164;Games;Console Next-Gen;Salvador;2;3499,0;concluido;6998,0
+PED-00497;2025-10-10;CLI-0079;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;concluido;1599,9
+PED-00255;2025-10-11;CLI-0059;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;concluido;1450,0
+PED-00381;2025-10-12;CLI-0004;Informática;"Monitor 27"" QHD";Salvador;1;1599,9;concluido;1599,9
+PED-00117;2025-10-13;CLI-0095;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00537;2025-10-15;CLI-0097;Informática;SSD NVMe 1TB;Rio de Janeiro;2;489,9;concluido;979,8
+PED-00585;2025-10-15;CLI-0126;Eletrônicos;"Smart TV 50""";Rio de Janeiro;3;2299,9;concluido;6899,7
+PED-00522;2025-10-15;CLI-0209;Eletrônicos;"Smart TV 50""";São Paulo;2;2299,9;concluido;4599,8
+PED-00065;2025-10-16;CLI-0156;Informática;"Monitor 27"" QHD";São Paulo;2;1599,9;pendente;3199,8
+PED-00300;2025-10-17;CLI-0069;Acessórios;Hub USB-C 7 em 1;Belo Horizonte;1;169,9;concluido;169,9
+PED-00068;2025-10-17;CLI-0166;Informática;"Monitor 27"" QHD";São Paulo;2;1599,9;concluido;3199,8
+PED-00268;2025-10-18;CLI-0036;Informática;SSD NVMe 1TB;Porto Alegre;1;489,9;concluido;489,9
+PED-00569;2025-10-19;CLI-0125;Acessórios;Hub USB-C 7 em 1;Belo Horizonte;1;169,9;concluido;169,9
+PED-00206;2025-10-19;CLI-0196;Informática;"Monitor 27"" QHD";Belo Horizonte;1;1599,9;concluido;1599,9
+PED-00331;2025-10-21;CLI-0004;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00234;2025-10-21;CLI-0184;Eletrônicos;Caixa de Som Portátil;Curitiba;1;329,5;concluido;329,5
+PED-00111;2025-10-22;CLI-0071;Acessórios;Mouse Sem Fio Pro;Curitiba;4;219,9;concluido;879,6
+PED-00462;2025-10-22;CLI-0111;Games;Controle Sem Fio;Curitiba;1;399,9;concluido;399,9
+PED-00307;2025-10-23;CLI-0197;Casa e Escritório;Mesa Regulável;Curitiba;1;1450,0;concluido;1450,0
+PED-00368;2025-10-23;CLI-0009;Acessórios;Mouse Sem Fio Pro;Brasília;1;219,9;concluido;219,9
+PED-00407;2025-10-23;CLI-0110;Informática;Notebook Ultrafino;Rio de Janeiro;1;3899,0;concluido;3899,0
+PED-00028;2025-10-24;CLI-0129;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;cancelado;449,9
+PED-00030;2025-10-24;CLI-0081;Casa e Escritório;Mesa Regulável;Belo Horizonte;2;1450,0;cancelado;2900,0
+PED-00118;2025-10-27;CLI-0007;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;concluido;1450,0
+PED-00452;2025-10-27;CLI-0040;Eletrônicos;Fone Bluetooth ANC;São Paulo;2;449,9;cancelado;899,8
+PED-00463;2025-10-28;CLI-0012;Casa e Escritório;Luminária LED Mesa;Porto Alegre;1;189,9;concluido;189,9
+PED-00121;2025-10-28;CLI-0158;Eletrônicos;Fone Bluetooth ANC;Brasília;2;449,9;concluido;899,8
+PED-00528;2025-10-28;CLI-0187;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00084;2025-10-28;CLI-0060;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00450;2025-10-29;CLI-0046;Casa e Escritório;Luminária LED Mesa;Rio de Janeiro;4;189,9;pendente;759,6
+PED-00127;2025-10-29;CLI-0030;Eletrônicos;"Smart TV 50""";Rio de Janeiro;1;2299,9;concluido;2299,9
+PED-00533;2025-10-30;CLI-0164;Casa e Escritório;Luminária LED Mesa;Rio de Janeiro;3;189,9;concluido;569,7
+PED-00299;2025-10-31;CLI-0138;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00196;2025-10-31;CLI-0087;Eletrônicos;Caixa de Som Portátil;Salvador;2;329,5;cancelado;659,0
+PED-00064;2025-10-31;CLI-0062;Games;Console Next-Gen;Curitiba;2;3499,0;concluido;6998,0
+PED-00570;2025-11-01;CLI-0198;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00208;2025-11-01;CLI-0039;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;2;449,9;concluido;899,8
+PED-00378;2025-11-01;CLI-0159;Casa e Escritório;Luminária LED Mesa;Curitiba;2;189,9;concluido;379,8
+PED-00211;2025-11-02;CLI-0150;Games;Headset Gamer;Porto Alegre;1;349,9;concluido;349,9
+PED-00294;2025-11-02;CLI-0159;Informática;Notebook Ultrafino;Brasília;1;3899,0;concluido;3899,0
+PED-00392;2025-11-03;CLI-0057;Eletrônicos;Caixa de Som Portátil;São Paulo;2;329,5;concluido;659,0
+PED-00487;2025-11-03;CLI-0022;Casa e Escritório;Luminária LED Mesa;Brasília;2;189,9;concluido;379,8
+PED-00141;2025-11-03;CLI-0156;Acessórios;Teclado Mecânico;Rio de Janeiro;1;389,9;concluido;389,9
+PED-00539;2025-11-05;CLI-0116;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;1;449,9;concluido;449,9
+PED-00006;2025-11-05;CLI-0060;Eletrônicos;"Smart TV 50""";Recife;2;2299,9;cancelado;4599,8
+PED-00258;2025-11-06;CLI-0036;Games;Headset Gamer;São Paulo;1;349,9;cancelado;349,9
+PED-00560;2025-11-06;CLI-0025;Acessórios;Mouse Sem Fio Pro;Recife;3;219,9;concluido;659,7
+PED-00266;2025-11-06;CLI-0009;Acessórios;Teclado Mecânico;Belo Horizonte;3;389,9;concluido;1169,7
+PED-00045;2025-11-07;CLI-0112;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00029;2025-11-07;CLI-0061;Acessórios;Mouse Sem Fio Pro;Curitiba;1;219,9;concluido;219,9
+PED-00249;2025-11-07;CLI-0049;Games;Controle Sem Fio;Porto Alegre;1;399,9;concluido;399,9
+PED-00112;2025-11-07;CLI-0206;Acessórios;Teclado Mecânico;São Paulo;2;389,9;concluido;779,8
+PED-00325;2025-11-07;CLI-0084;Casa e Escritório;Cadeira Ergonômica;São Paulo;4;1199,0;concluido;4796,0
+PED-00138;2025-11-08;CLI-0196;Acessórios;Teclado Mecânico;São Paulo;1;389,9;concluido;389,9
+PED-00008;2025-11-08;CLI-0164;Casa e Escritório;Cadeira Ergonômica;Rio de Janeiro;1;1199,0;concluido;1199,0
+PED-00376;2025-11-09;CLI-0194;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;2;449,9;concluido;899,8
+PED-00119;2025-11-09;CLI-0105;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;3;449,9;concluido;1349,7
+PED-00083;2025-11-09;CLI-0021;Eletrônicos;"Smart TV 50""";São Paulo;2;2299,9;concluido;4599,8
+PED-00205;2025-11-10;CLI-0094;Informática;"Monitor 27"" QHD";Porto Alegre;2;1599,9;concluido;3199,8
+PED-00153;2025-11-11;CLI-0011;Informática;SSD NVMe 1TB;Brasília;1;489,9;concluido;489,9
+PED-00242;2025-11-11;CLI-0153;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00183;2025-11-11;CLI-0094;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00295;2025-11-11;CLI-0047;Acessórios;Teclado Mecânico;Rio de Janeiro;1;389,9;concluido;389,9
+PED-00070;2025-11-12;CLI-0152;Casa e Escritório;Mesa Regulável;Brasília;1;1450,0;concluido;1450,0
+PED-00591;2025-11-12;CLI-0106;Eletrônicos;"Smart TV 50""";Porto Alegre;2;2299,9;pendente;4599,8
+PED-00198;2025-11-13;CLI-0078;Informática;SSD NVMe 1TB;Curitiba;1;489,9;concluido;489,9
+PED-00306;2025-11-13;CLI-0174;Informática;SSD NVMe 1TB;São Paulo;1;489,9;concluido;489,9
+PED-00011;2025-11-14;CLI-0110;Informática;SSD NVMe 1TB;Porto Alegre;1;489,9;cancelado;489,9
+PED-00113;2025-11-14;CLI-0025;Acessórios;Hub USB-C 7 em 1;São Paulo;2;169,9;cancelado;339,8
+PED-00012;2025-11-14;CLI-0040;Casa e Escritório;Cadeira Ergonômica;Brasília;2;1199,0;concluido;2398,0
+PED-00483;2025-11-14;CLI-0055;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00316;2025-11-14;CLI-0003;Casa e Escritório;Luminária LED Mesa;Belo Horizonte;1;189,9;concluido;189,9
+PED-00575;2025-11-14;CLI-0051;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00239;2025-11-14;CLI-0101;Casa e Escritório;Mesa Regulável;Recife;1;1450,0;concluido;1450,0
+PED-00360;2025-11-15;CLI-0096;Acessórios;Hub USB-C 7 em 1;Recife;3;169,9;concluido;509,7
+PED-00139;2025-11-15;CLI-0008;Casa e Escritório;Mesa Regulável;Porto Alegre;1;1450,0;concluido;1450,0
+PED-00587;2025-11-17;CLI-0058;Informática;Notebook Ultrafino;Recife;3;3899,0;concluido;11697,0
+PED-00409;2025-11-17;CLI-0129;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;concluido;449,9
+PED-00246;2025-11-17;CLI-0172;Casa e Escritório;Cadeira Ergonômica;Recife;4;1199,0;concluido;4796,0
+PED-00478;2025-11-17;CLI-0189;Eletrônicos;Caixa de Som Portátil;Recife;2;329,5;concluido;659,0
+PED-00485;2025-11-17;CLI-0147;Casa e Escritório;Mesa Regulável;São Paulo;1;1450,0;concluido;1450,0
+PED-00324;2025-11-18;CLI-0138;Acessórios;Teclado Mecânico;São Paulo;2;389,9;concluido;779,8
+PED-00151;2025-11-18;CLI-0071;Informática;"Monitor 27"" QHD";Rio de Janeiro;1;1599,9;concluido;1599,9
+PED-00486;2025-11-19;CLI-0047;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00352;2025-11-19;CLI-0092;Casa e Escritório;Cadeira Ergonômica;Porto Alegre;4;1199,0;concluido;4796,0
+PED-00293;2025-11-20;CLI-0126;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00454;2025-11-20;CLI-0104;Casa e Escritório;Luminária LED Mesa;Belo Horizonte;1;189,9;concluido;189,9
+PED-00076;2025-11-21;CLI-0048;Informática;SSD NVMe 1TB;Porto Alegre;1;489,9;concluido;489,9
+PED-00595;2025-11-21;CLI-0070;Eletrônicos;Fone Bluetooth ANC;São Paulo;2;449,9;pendente;899,8
+PED-00090;2025-11-22;CLI-0172;Games;Controle Sem Fio;Rio de Janeiro;1;399,9;concluido;399,9
+PED-00292;2025-11-22;CLI-0053;Informática;"Monitor 27"" QHD";Porto Alegre;1;1599,9;concluido;1599,9
+PED-00389;2025-11-22;CLI-0093;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00408;2025-11-22;CLI-0136;Acessórios;Mouse Sem Fio Pro;Porto Alegre;3;219,9;concluido;659,7
+PED-00079;2025-11-23;CLI-0113;Informática;Notebook Ultrafino;Belo Horizonte;1;3899,0;concluido;3899,0
+PED-00366;2025-11-23;CLI-0185;Informática;Notebook Ultrafino;Porto Alegre;1;3899,0;concluido;3899,0
+PED-00495;2025-11-23;CLI-0110;Acessórios;Teclado Mecânico;São Paulo;1;389,9;concluido;389,9
+PED-00125;2025-11-23;CLI-0153;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00002;2025-11-24;CLI-0167;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00057;2025-11-24;CLI-0016;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;1;449,9;concluido;449,9
+PED-00238;2025-11-25;CLI-0115;Casa e Escritório;Mesa Regulável;Salvador;1;1450,0;cancelado;1450,0
+PED-00086;2025-11-25;CLI-0043;Casa e Escritório;Mesa Regulável;São Paulo;2;1450,0;concluido;2900,0
+PED-00447;2025-11-25;CLI-0204;Acessórios;Hub USB-C 7 em 1;Belo Horizonte;1;169,9;concluido;169,9
+PED-00578;2025-11-26;CLI-0022;Eletrônicos;Fone Bluetooth ANC;Porto Alegre;1;449,9;concluido;449,9
+PED-00020;2025-11-26;CLI-0059;Casa e Escritório;Cadeira Ergonômica;Curitiba;1;1199,0;concluido;1199,0
+PED-00074;2025-11-27;CLI-0178;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00470;2025-11-27;CLI-0125;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00265;2025-11-27;CLI-0059;Casa e Escritório;Cadeira Ergonômica;Salvador;3;1199,0;concluido;3597,0
+PED-00021;2025-11-27;CLI-0147;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;concluido;1599,9
+PED-00338;2025-11-27;CLI-0072;Informática;Notebook Ultrafino;São Paulo;4;3899,0;concluido;15596,0
+PED-00160;2025-11-27;CLI-0055;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00039;2025-11-28;CLI-0105;Acessórios;Teclado Mecânico;Salvador;2;389,9;pendente;779,8
+PED-00096;2025-11-28;CLI-0107;Informática;SSD NVMe 1TB;Porto Alegre;1;489,9;concluido;489,9
+PED-00468;2025-11-29;CLI-0014;Eletrônicos;"Smart TV 50""";Belo Horizonte;2;2299,9;cancelado;4599,8
+PED-00312;2025-11-29;CLI-0022;Games;Controle Sem Fio;Rio de Janeiro;1;399,9;concluido;399,9
+PED-00062;2025-11-30;CLI-0098;Informática;Notebook Ultrafino;Rio de Janeiro;1;3899,0;concluido;3899,0
+PED-00286;2025-11-30;CLI-0148;Eletrônicos;Caixa de Som Portátil;Curitiba;1;329,5;concluido;329,5
+PED-00568;2025-11-30;CLI-0077;Informática;SSD NVMe 1TB;São Paulo;1;489,9;concluido;489,9
+PED-00593;2025-12-01;CLI-0176;Casa e Escritório;Luminária LED Mesa;São Paulo;1;189,9;concluido;189,9
+PED-00230;2025-12-01;CLI-0104;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;1;329,5;concluido;329,5
+PED-00270;2025-12-01;CLI-0097;Acessórios;Teclado Mecânico;Rio de Janeiro;1;389,9;concluido;389,9
+PED-00179;2025-12-02;CLI-0113;Eletrônicos;Fone Bluetooth ANC;Rio de Janeiro;1;449,9;cancelado;449,9
+PED-00001;2025-12-02;CLI-0140;Informática;Notebook Ultrafino;Curitiba;2;3899,0;concluido;7798,0
+PED-00397;2025-12-02;CLI-0167;Casa e Escritório;Mesa Regulável;Porto Alegre;1;1450,0;concluido;1450,0
+PED-00219;2025-12-02;CLI-0144;Informática;Notebook Ultrafino;São Paulo;2;3899,0;concluido;7798,0
+PED-00433;2025-12-02;CLI-0117;Games;Controle Sem Fio;Brasília;2;399,9;concluido;799,8
+PED-00035;2025-12-03;CLI-0068;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;concluido;189,9
+PED-00440;2025-12-03;CLI-0156;Games;Headset Gamer;Rio de Janeiro;3;349,9;cancelado;1049,7
+PED-00401;2025-12-03;CLI-0186;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00297;2025-12-03;CLI-0092;Eletrônicos;Fone Bluetooth ANC;Curitiba;2;449,9;pendente;899,8
+PED-00502;2025-12-03;CLI-0158;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00434;2025-12-03;CLI-0088;Informática;Notebook Ultrafino;São Paulo;2;3899,0;concluido;7798,0
+PED-00056;2025-12-03;CLI-0036;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;1;449,9;concluido;449,9
+PED-00231;2025-12-04;CLI-0040;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00320;2025-12-04;CLI-0076;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00438;2025-12-04;CLI-0142;Casa e Escritório;Mesa Regulável;Porto Alegre;1;1450,0;cancelado;1450,0
+PED-00260;2025-12-04;CLI-0185;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;concluido;329,5
+PED-00162;2025-12-05;CLI-0047;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00106;2025-12-05;CLI-0092;Games;Console Next-Gen;São Paulo;1;3499,0;concluido;3499,0
+PED-00361;2025-12-05;CLI-0164;Informática;Notebook Ultrafino;Rio de Janeiro;2;3899,0;pendente;7798,0
+PED-00277;2025-12-05;CLI-0206;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;cancelado;449,9
+PED-00087;2025-12-05;CLI-0021;Acessórios;Teclado Mecânico;Belo Horizonte;1;389,9;concluido;389,9
+PED-00583;2025-12-06;CLI-0167;Acessórios;Mouse Sem Fio Pro;Brasília;1;219,9;concluido;219,9
+PED-00214;2025-12-08;CLI-0045;Games;Controle Sem Fio;Rio de Janeiro;1;399,9;concluido;399,9
+PED-00034;2025-12-08;CLI-0068;Informática;SSD NVMe 1TB;Salvador;1;489,9;concluido;489,9
+PED-00371;2025-12-09;CLI-0187;Eletrônicos;"Smart TV 50""";Belo Horizonte;1;2299,9;concluido;2299,9
+PED-00251;2025-12-09;CLI-0190;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00050;2025-12-09;CLI-0051;Eletrônicos;"Smart TV 50""";São Paulo;2;2299,9;concluido;4599,8
+PED-00031;2025-12-09;CLI-0118;Eletrônicos;Fone Bluetooth ANC;Curitiba;1;449,9;concluido;449,9
+PED-00427;2025-12-09;CLI-0170;Casa e Escritório;Luminária LED Mesa;São Paulo;2;189,9;concluido;379,8
+PED-00041;2025-12-09;CLI-0098;Acessórios;Teclado Mecânico;Porto Alegre;1;389,9;cancelado;389,9
+PED-00176;2025-12-10;CLI-0179;Acessórios;Mouse Sem Fio Pro;Curitiba;2;219,9;concluido;439,8
+PED-00574;2025-12-10;CLI-0068;Eletrônicos;Caixa de Som Portátil;Belo Horizonte;2;329,5;concluido;659,0
+PED-00596;2025-12-10;CLI-0113;Acessórios;Mouse Sem Fio Pro;Recife;1;219,9;cancelado;219,9
+PED-00089;2025-12-11;CLI-0072;Casa e Escritório;Cadeira Ergonômica;Curitiba;1;1199,0;concluido;1199,0
+PED-00303;2025-12-11;CLI-0036;Games;Headset Gamer;São Paulo;2;349,9;concluido;699,8
+PED-00573;2025-12-11;CLI-0024;Informática;"Monitor 27"" QHD";Belo Horizonte;2;1599,9;concluido;3199,8
+PED-00023;2025-12-11;CLI-0028;Casa e Escritório;Cadeira Ergonômica;Rio de Janeiro;1;1199,0;concluido;1199,0
+PED-00337;2025-12-11;CLI-0001;Casa e Escritório;Luminária LED Mesa;Recife;3;189,9;concluido;569,7
+PED-00250;2025-12-11;CLI-0186;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00357;2025-12-12;CLI-0208;Games;Headset Gamer;Recife;1;349,9;cancelado;349,9
+PED-00257;2025-12-12;CLI-0139;Eletrônicos;Caixa de Som Portátil;São Paulo;1;329,5;pendente;329,5
+PED-00444;2025-12-12;CLI-0107;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;concluido;189,9
+PED-00173;2025-12-12;CLI-0135;Informática;"Monitor 27"" QHD";Curitiba;1;1599,9;pendente;1599,9
+PED-00115;2025-12-13;CLI-0124;Casa e Escritório;Mesa Regulável;São Paulo;2;1450,0;pendente;2900,0
+PED-00048;2025-12-13;CLI-0001;Eletrônicos;Caixa de Som Portátil;Belo Horizonte;1;329,5;concluido;329,5
+PED-00093;2025-12-13;CLI-0053;Casa e Escritório;Mesa Regulável;Porto Alegre;2;1450,0;concluido;2900,0
+PED-00163;2025-12-13;CLI-0193;Acessórios;Mouse Sem Fio Pro;Curitiba;4;219,9;concluido;879,6
+PED-00069;2025-12-13;CLI-0188;Casa e Escritório;Mesa Regulável;Rio de Janeiro;2;1450,0;concluido;2900,0
+PED-00509;2025-12-13;CLI-0003;Acessórios;Teclado Mecânico;Belo Horizonte;3;389,9;concluido;1169,7
+PED-00466;2025-12-14;CLI-0032;Games;Console Next-Gen;Belo Horizonte;1;3499,0;concluido;3499,0
+PED-00134;2025-12-14;CLI-0144;Acessórios;Hub USB-C 7 em 1;Recife;1;169,9;concluido;169,9
+PED-00193;2025-12-15;CLI-0034;Eletrônicos;Caixa de Som Portátil;São Paulo;2;329,5;concluido;659,0
+PED-00551;2025-12-15;CLI-0181;Informática;Notebook Ultrafino;São Paulo;1;3899,0;concluido;3899,0
+PED-00402;2025-12-15;CLI-0079;Casa e Escritório;Cadeira Ergonômica;Porto Alegre;1;1199,0;concluido;1199,0
+PED-00588;2025-12-15;CLI-0059;Casa e Escritório;Luminária LED Mesa;Curitiba;1;189,9;concluido;189,9
+PED-00013;2025-12-15;CLI-0003;Casa e Escritório;Mesa Regulável;Recife;1;1450,0;concluido;1450,0
+PED-00298;2025-12-16;CLI-0126;Games;Headset Gamer;Rio de Janeiro;2;349,9;concluido;699,8
+PED-00157;2025-12-16;CLI-0155;Informática;SSD NVMe 1TB;Recife;2;489,9;cancelado;979,8
+PED-00014;2025-12-16;CLI-0041;Acessórios;Hub USB-C 7 em 1;Rio de Janeiro;1;169,9;concluido;169,9
+PED-00281;2025-12-16;CLI-0113;Eletrônicos;Caixa de Som Portátil;Porto Alegre;1;329,5;concluido;329,5
+PED-00275;2025-12-17;CLI-0043;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;concluido;449,9
+PED-00460;2025-12-17;CLI-0190;Eletrônicos;Caixa de Som Portátil;Salvador;2;329,5;concluido;659,0
+PED-00009;2025-12-17;CLI-0081;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00475;2025-12-18;CLI-0140;Acessórios;Mouse Sem Fio Pro;Belo Horizonte;3;219,9;cancelado;659,7
+PED-00026;2025-12-18;CLI-0068;Games;Console Next-Gen;Recife;1;3499,0;cancelado;3499,0
+PED-00384;2025-12-18;CLI-0102;Eletrônicos;Caixa de Som Portátil;Rio de Janeiro;2;329,5;cancelado;659,0
+PED-00443;2025-12-18;CLI-0129;Acessórios;Hub USB-C 7 em 1;Recife;2;169,9;concluido;339,8
+PED-00489;2025-12-18;CLI-0034;Informática;SSD NVMe 1TB;Rio de Janeiro;1;489,9;concluido;489,9
+PED-00594;2025-12-19;CLI-0048;Eletrônicos;Caixa de Som Portátil;Curitiba;1;329,5;cancelado;329,5
+PED-00597;2025-12-19;CLI-0156;Informática;Notebook Ultrafino;Porto Alegre;1;3899,0;concluido;3899,0
+PED-00274;2025-12-19;CLI-0063;Informática;Notebook Ultrafino;Belo Horizonte;2;3899,0;concluido;7798,0
+PED-00488;2025-12-19;CLI-0169;Casa e Escritório;Luminária LED Mesa;São Paulo;2;189,9;concluido;379,8
+PED-00147;2025-12-20;CLI-0135;Eletrônicos;"Smart TV 50""";Curitiba;1;2299,9;concluido;2299,9
+PED-00110;2025-12-20;CLI-0028;Acessórios;Mouse Sem Fio Pro;Brasília;4;219,9;concluido;879,6
+PED-00385;2025-12-20;CLI-0210;Acessórios;Teclado Mecânico;São Paulo;3;389,9;concluido;1169,7
+PED-00437;2025-12-20;CLI-0198;Eletrônicos;Caixa de Som Portátil;Curitiba;2;329,5;cancelado;659,0
+PED-00567;2025-12-20;CLI-0040;Games;Headset Gamer;Salvador;1;349,9;concluido;349,9
+PED-00448;2025-12-21;CLI-0176;Games;Controle Sem Fio;Porto Alegre;1;399,9;concluido;399,9
+PED-00036;2025-12-21;CLI-0164;Acessórios;Mouse Sem Fio Pro;Porto Alegre;1;219,9;pendente;219,9
+PED-00291;2025-12-21;CLI-0048;Games;Console Next-Gen;Curitiba;2;3499,0;concluido;6998,0
+PED-00308;2025-12-22;CLI-0199;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;cancelado;1599,9
+PED-00060;2025-12-22;CLI-0104;Informática;"Monitor 27"" QHD";Curitiba;1;1599,9;concluido;1599,9
+PED-00471;2025-12-22;CLI-0044;Casa e Escritório;Mesa Regulável;Recife;2;1450,0;concluido;2900,0
+PED-00581;2025-12-22;CLI-0066;Eletrônicos;Caixa de Som Portátil;Belo Horizonte;3;329,5;concluido;988,5
+PED-00576;2025-12-22;CLI-0109;Informática;SSD NVMe 1TB;Curitiba;1;489,9;concluido;489,9
+PED-00349;2025-12-22;CLI-0110;Acessórios;Teclado Mecânico;Rio de Janeiro;1;389,9;concluido;389,9
+PED-00184;2025-12-23;CLI-0093;Eletrônicos;"Smart TV 50""";Curitiba;1;2299,9;concluido;2299,9
+PED-00247;2025-12-23;CLI-0062;Eletrônicos;Fone Bluetooth ANC;Belo Horizonte;1;449,9;cancelado;449,9
+PED-00424;2025-12-23;CLI-0124;Games;Console Next-Gen;Salvador;1;3499,0;concluido;3499,0
+PED-00342;2025-12-24;CLI-0198;Informática;"Monitor 27"" QHD";Rio de Janeiro;1;1599,9;concluido;1599,9
+PED-00185;2025-12-24;CLI-0036;Games;Controle Sem Fio;São Paulo;1;399,9;concluido;399,9
+PED-00100;2025-12-24;CLI-0181;Informática;"Monitor 27"" QHD";Porto Alegre;1;1599,9;cancelado;1599,9
+PED-00273;2025-12-24;CLI-0091;Casa e Escritório;Luminária LED Mesa;São Paulo;1;189,9;concluido;189,9
+PED-00461;2025-12-25;CLI-0204;Acessórios;Mouse Sem Fio Pro;São Paulo;1;219,9;concluido;219,9
+PED-00042;2025-12-25;CLI-0103;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00177;2025-12-25;CLI-0011;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00341;2025-12-25;CLI-0052;Informática;"Monitor 27"" QHD";São Paulo;1;1599,9;concluido;1599,9
+PED-00311;2025-12-25;CLI-0110;Eletrônicos;"Smart TV 50""";São Paulo;1;2299,9;concluido;2299,9
+PED-00335;2025-12-25;CLI-0190;Eletrônicos;"Smart TV 50""";Porto Alegre;1;2299,9;concluido;2299,9
+PED-00529;2025-12-25;CLI-0122;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;concluido;449,9
+PED-00053;2025-12-26;CLI-0035;Eletrônicos;"Smart TV 50""";São Paulo;3;2299,9;concluido;6899,7
+PED-00152;2025-12-26;CLI-0166;Informática;Notebook Ultrafino;Rio de Janeiro;1;3899,0;cancelado;3899,0
+PED-00248;2025-12-26;CLI-0136;Games;Headset Gamer;Rio de Janeiro;1;349,9;concluido;349,9
+PED-00085;2025-12-26;CLI-0161;Eletrônicos;"Smart TV 50""";Porto Alegre;3;2299,9;concluido;6899,7
+PED-00442;2025-12-26;CLI-0052;Informática;SSD NVMe 1TB;Curitiba;3;489,9;concluido;1469,7
+PED-00166;2025-12-28;CLI-0133;Games;Headset Gamer;Porto Alegre;3;349,9;cancelado;1049,7
+PED-00170;2025-12-28;CLI-0039;Casa e Escritório;Cadeira Ergonômica;São Paulo;1;1199,0;concluido;1199,0
+PED-00479;2025-12-29;CLI-0053;Eletrônicos;Fone Bluetooth ANC;São Paulo;1;449,9;concluido;449,9
+PED-00210;2025-12-29;CLI-0107;Informática;Notebook Ultrafino;Curitiba;1;3899,0;concluido;3899,0
+PED-00146;2025-12-30;CLI-0206;Informática;"Monitor 27"" QHD";Rio de Janeiro;1;1599,9;pendente;1599,9
+PED-00150;2025-12-30;CLI-0145;Informática;SSD NVMe 1TB;Rio de Janeiro;2;489,9;concluido;979,8

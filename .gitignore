@@ -1,0 +1,19 @@
+# Ambientes virtuais
+.venv/
+venv/
+env/
+
+# Segredos (NUNCA versionar o .env — apenas o .env.example!)
+.env
+.env.*
+!.env.example
+
+# Cache Python e Pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Logs e arquivos do sistema
+*.log
+.DS_Store
+Thumbs.db
